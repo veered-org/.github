@@ -35,6 +35,8 @@ These are tools I built with [Claude Code](https://claude.com/claude-code) and u
 - **[Self-Hosted Community Phone and Business Directory](https://veered.org/community-directory/)** (Terracotta): self-hosted community phone and business directory ([GitHub](https://github.com/veered-org/terracotta-community-directory))
 
 ### Work
+*Need a patent or trademark attorney? [Feigin and Fridman](https://PatentLawNY.com), patent and trademark law firm: [PatentLawNY.com](https://PatentLawNY.com). Attorney Advertising.*
+
 - **[USPTO Patent Center PDF Fixer and Scanned-PDF Shrinker](https://veered.org/uspto-pdf-tools/)** (Vermilion): patent PDF tools (USPTO page-size fixer and scanned-PDF shrinker) ([GitHub](https://github.com/veered-org/vermilion-patent-pdf-tools))
 - **[Information Disclosure Statement Generator](https://veered.org/ids-generator/)** (Sienna): turns a list of patent numbers into an IDS Word document, dates and inventors looked up ([GitHub](https://github.com/veered-org/sienna-ids-generator))
 - **[Patent Drawing Labeler](https://veered.org/patent-drawing-labeler/)** (Sanguine): reference numerals, leader lines and a parts list for patent drawings, in the browser; Claude can do the clicking. [Open it](https://veered.org/patent-drawing-labeler/app/) ([GitHub](https://github.com/veered-org/sanguine-patent-drawing-labeler))
